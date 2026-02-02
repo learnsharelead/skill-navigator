@@ -1,0 +1,292 @@
+{
+  "skills": [
+    {
+      "id": "algorithmic-art",
+      "name": "Algorithmic Art",
+      "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to avoid copyright violations.",
+      "usage": "Create an interactive p5.js sketch using flow fields to visualize a chaotic attractor system. Use the 'midnight' palette.",
+      "category": "design",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\algorithmic-art"
+    },
+    {
+      "id": "artifacts-builder",
+      "name": "Artifacts Builder",
+      "description": "Tools for creating elaborate HTML artifacts (React, Tailwind, Shadcn).",
+      "usage": "Build a React + Tailwind Dashboard for a 'Smart Home Energy Monitor'. Include charts for power usage and switches for device control.",
+      "category": "design",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\artifacts-builder"
+    },
+    {
+      "id": "brand-guidelines",
+      "name": "Brand Guidelines",
+      "description": "Applies Anthropic's official brand colors and typography to artifacts. Use it when brand colors, visual formatting, or design standards apply.",
+      "usage": "Review the current artifact I'm working on and ensure it strictly adheres to Anthropic's official brand guidelines for typography and color usage.",
+      "category": "general",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\brand-guidelines"
+    },
+    {
+      "id": "canvas-design",
+      "name": "Canvas Design",
+      "description": "Create beautiful visual art in .png and .pdf documents using design philosophy.",
+      "usage": "Generate a minimalist, high-resolution background image featuring geometric shapes in shades of deep indigo and teal. Save it as a PNG.",
+      "category": "design",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\canvas-design"
+    },
+    {
+      "id": "changelog-generator",
+      "name": "Changelog Generator",
+      "description": "Automatically creates user-facing changelogs from git commits by analyzing history and transforming technical commits into release notes.",
+      "usage": "Analyze the git commit history for the past 7 days and generate a professional, user-facing changelog, grouping items by features and fixes.",
+      "category": "general",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\changelog-generator"
+    },
+    {
+      "id": "competitive-ads-extractor",
+      "name": "Competitive Ads Extractor",
+      "description": "Extracts and analyzes competitors' ads from ad libraries (Facebook, LinkedIn, etc.) to understand what messaging, problems, and creative approaches are working. Helps inspire and improve your own ad campaigns.",
+      "usage": "Research and extract active Facebook ads for 'Asana' and 'Monday.com'. Analyze their creative hooks and value propositions.",
+      "category": "communication",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\competitive-ads-extractor"
+    },
+    {
+      "id": "connect",
+      "name": "Connect",
+      "description": "Connect Claude to any app. Send emails, create issues, post messages, update databases - take real actions across Gmail, Slack, GitHub, Notion, and 1000+ services.",
+      "usage": "Connect to my Gmail account and search for all emails from 'billing@aws.com' received in the last month with attachments.",
+      "category": "development",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\connect"
+    },
+    {
+      "id": "connect-apps",
+      "name": "Connect Apps",
+      "description": "Connect Claude to external apps like Gmail, Slack, GitHub. Use this skill when the user wants to send emails, create issues, post messages, or take actions in external services.",
+      "usage": "Setup a connection to Slack so I can post automated deployment notifications to the #engineering channel.",
+      "category": "development",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\connect-apps"
+    },
+    {
+      "id": "content-research-writer",
+      "name": "Content Research Writer",
+      "description": "Assists in writing high-quality content by conducting research, improving hooks, and engaging in a collaborative writing process.",
+      "usage": "Help me write a deep-dive technical article about 'The Future of Agentic AI'. conducting research on recent papers and outlining the key arguments.",
+      "category": "communication",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\content-research-writer"
+    },
+    {
+      "id": "developer-growth-analysis",
+      "name": "Developer Growth Analysis",
+      "description": "Analyzes your recent conversation history to identify coding patterns and areas for improvement.",
+      "usage": "Analyze my recent coding sessions and conversation history. Identify my most common syntax errors and suggest 3 specific habits to improve my efficiency.",
+      "category": "development",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\developer-growth-analysis"
+    },
+    {
+      "id": "doc-coauthoring",
+      "name": "Doc Coauthoring",
+      "description": "Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This workflow helps users efficiently transfer context, refine content through iteration, and verify the doc works for readers. Trigger when user mentions writing docs, creating proposals, drafting specs, or similar documentation tasks.",
+      "usage": "I need to write a Technical Design Document (TDD) for a new microservice. Guide me through the process, starting with the Problem Statement and API Contract.",
+      "category": "productivity",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\doc-coauthoring"
+    },
+    {
+      "id": "docx",
+      "name": "Docx",
+      "description": "Comprehensive document creation, editing, and analysis with support for tracked changes, comments, formatting preservation, and text extraction. When Claude needs to work with professional documents (.docx files) for: (1) Creating new documents, (2) Modifying or editing content, (3) Working with tracked changes, (4) Adding comments, or any other document tasks",
+      "usage": "Read the 'Contract_Draft.docx' file, track all changes for the legal review section, and add comments highlighting potential risks in the liability clause.",
+      "category": "productivity",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\docx"
+    },
+    {
+      "id": "domain-name-brainstormer",
+      "name": "Domain Name Brainstormer",
+      "description": "Brainstorm creative domain names and check availability.",
+      "usage": "Brainstorm 10 catchy, available domain names for a startup building 'AI-powered personal finance tools for Gen Z'. Check for .com and .io availability.",
+      "category": "general",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\domain-name-brainstormer"
+    },
+    {
+      "id": "file-organizer",
+      "name": "File Organizer",
+      "description": "Intelligently organizes your files and folders across your computer using Antigravity's tools. Reduces cognitive load and keeps your digital workspace tidy.",
+      "usage": "Scan my 'Downloads' folder. Organize all files into subfolders based on their extension (Images, Documents, Installers) and archive anything older than 6 months.",
+      "category": "productivity",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\file-organizer"
+    },
+    {
+      "id": "frontend-design",
+      "name": "Frontend Design",
+      "description": "Create distinctive, production-grade frontend interfaces with high design quality. Use this skill when the user asks to build web components, pages, artifacts, posters, or applications (examples include websites, landing pages, dashboards, React components, HTML/CSS layouts, or when styling/beautifying any web UI). Generates creative, polished code and UI design that avoids generic AI aesthetics.",
+      "usage": "Design a modern, glassmorphism-style landing page for a SaaS product. Use a dark theme with neon accents, smooth scroll animations, and a responsive grid layout.",
+      "category": "design",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\frontend-design"
+    },
+    {
+      "id": "image-enhancer",
+      "name": "Image Enhancer",
+      "description": "Improves the quality of images by generating new, enhanced versions.",
+      "usage": "Take the 'profile_pic_lowres.jpg' image, upscale it by 4x, remove the background noise, and improve the lighting balance.",
+      "category": "design",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\image-enhancer"
+    },
+    {
+      "id": "internal-comms",
+      "name": "Internal Comms",
+      "description": "A set of resources to help me write all kinds of internal communications. Antigravity should use this skill whenever asked to write some sort of internal communications.",
+      "usage": "Draft a company-wide email announcing the new 'Remote Work Policy'. The tone should be professional yet empathetic, clearly outlining the 3 key changes.",
+      "category": "communication",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\internal-comms"
+    },
+    {
+      "id": "invoice-organizer",
+      "name": "Invoice Organizer",
+      "description": "Organizes invoices and receipts for taxes.",
+      "usage": "Extract data from all PDF invoices in the 'Receipts' folder. Create a summary CSV listing Date, Vendor, Amount, and Tax ID for each.",
+      "category": "productivity",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\invoice-organizer"
+    },
+    {
+      "id": "langsmith-fetch",
+      "name": "Langsmith Fetch",
+      "description": "Debug LangChain and LangGraph agents by fetching execution traces from LangSmith Studio. Use when debugging agent behavior, investigating errors, analyzing tool calls, checking memory operations, or examining agent performance. Automatically fetches recent traces and analyzes execution patterns. Requires langsmith-fetch CLI installed.",
+      "usage": "Fetch the execution traces for the last 5 runs of the 'SearchAgent'. Analyze the latency for the retrieval step and identify any redundant tool calls.",
+      "category": "development",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\langsmith-fetch"
+    },
+    {
+      "id": "lead-research-assistant",
+      "name": "Lead Research Assistant",
+      "description": "Identifies high-quality leads for your product or service by analyzing your business, searching for target companies, and providing actionable contact strategies. Perfect for sales, business development, and marketing professionals.",
+      "usage": "Find 20 B2B SaaS companies in the Healthcare sector in California with 50-200 employees. List their CTO's name and LinkedIn profile.",
+      "category": "general",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\lead-research-assistant"
+    },
+    {
+      "id": "mcp-builder",
+      "name": "Mcp Builder",
+      "description": "Guide for creating high-quality MCP (Model Context Protocol) servers.",
+      "usage": "Help me build a custom MCP server that connects Antigravity to my local SQLite database at './data.db' so I can query it using natural language.",
+      "category": "development",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\mcp-builder"
+    },
+    {
+      "id": "meeting-insights-analyzer",
+      "name": "Meeting Insights Analyzer",
+      "description": "Analyze meeting transcripts for insights and action items.",
+      "usage": "Analyze the transcript of the 'Q3 Planning Meeting'. Extract all assigned Action Items, owner names, and due dates into a bulleted summary.",
+      "category": "communication",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\meeting-insights-analyzer"
+    },
+    {
+      "id": "pdf",
+      "name": "Pdf",
+      "description": "Comprehensive PDF manipulation toolkit for extracting text and tables, creating new PDFs, merging/splitting documents, and handling forms. When Claude needs to fill in a PDF form or programmatically process, generate, or analyze PDF documents at scale.",
+      "usage": "Merge 'Chapter1.pdf', 'Chapter2.pdf', and 'Chapter3.pdf' into a single file named 'Full_Book.pdf'. Then, add a watermark saying 'DRAFT' to every page.",
+      "category": "productivity",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\pdf"
+    },
+    {
+      "id": "pptx",
+      "name": "Pptx",
+      "description": "Presentation creation, editing, and analysis. When Claude needs to work with presentations (.pptx files) for: (1) Creating new presentations, (2) Modifying or editing content, (3) Working with layouts, (4) Adding comments or speaker notes, or any other presentation tasks",
+      "usage": "Create a 10-slide pitch deck presentation for my startup. Use a clean, corporate theme. Slide 1 should be the Title, Slide 2 the Problem, Slide 3 the Solution.",
+      "category": "productivity",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\pptx"
+    },
+    {
+      "id": "raffle-winner-picker",
+      "name": "Raffle Winner Picker",
+      "description": "Picks random winners from lists, spreadsheets, or Google Sheets for giveaways, raffles, and contests. Ensures fair, unbiased selection with transparency.",
+      "usage": "Read the list of participants from 'attendees.csv' and fairly select 3 random winners for the giveaway. ensuring no duplicate entries.",
+      "category": "general",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\raffle-winner-picker"
+    },
+    {
+      "id": "skill-navigator",
+      "name": "Skill Navigator",
+      "description": "A specialized guide for navigating, understanding, and activating Antigravity skills from the global library.",
+      "usage": "Help me find a skill that allows me to edit video files directly from the chat interface.",
+      "category": "general",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\skill-navigator"
+    },
+    {
+      "id": "skill-share",
+      "name": "Skill Share",
+      "description": "A skill that creates new Claude skills and automatically shares them on Slack using Rube for seamless team collaboration and skill discovery.",
+      "usage": "Package my current 'CodeReviewer' workflow as a new skill and share it to the team's shared library so others can install it.",
+      "category": "general",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\skill-share"
+    },
+    {
+      "id": "slack-gif-creator",
+      "name": "Slack Gif Creator",
+      "description": "Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and animation concepts. Use when users request animated GIFs for Slack like \"make me a GIF of X doing Y for Slack.",
+      "usage": "Create a custom animated GIF for Slack showing a 'Deploying Rocket'. It should transparent, loop smoothly, and be under 128KB.",
+      "category": "design",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\slack-gif-creator"
+    },
+    {
+      "id": "tailored-resume-generator",
+      "name": "Tailored Resume Generator",
+      "description": "Analyzes job descriptions and generates tailored resumes.",
+      "usage": "Read my 'Resume_Master.pdf' and the job description for 'Senior Software Engineer at Google'. Generate a tailored version of my resume highlighting relevant distributed systems experience.",
+      "category": "productivity",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\tailored-resume-generator"
+    },
+    {
+      "id": "template-skill",
+      "name": "Template Skill",
+      "description": "Replace with description of the skill and when Claude should use it.",
+      "usage": "Ask the agent: 'Help me use this!'",
+      "category": "general",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\template-skill"
+    },
+    {
+      "id": "theme-factory",
+      "name": "Theme Factory",
+      "description": "Toolkit for styling artifacts with professional themes.",
+      "usage": "Apply a 'Cyberpunk 2077' visual theme to the current HTML artifact. Use yellow and black contrast, glitch effects on hover, and mono fonts.",
+      "category": "design",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\theme-factory"
+    },
+    {
+      "id": "twitter-algorithm-optimizer",
+      "name": "Twitter Algorithm Optimizer",
+      "description": "Analyze and optimize tweets for maximum reach using Twitter's open-source algorithm insights. Rewrite and edit user tweets to improve engagement and visibility based on how the recommendation system ranks content.",
+      "usage": "Analyze this draft tweet thread. Rewrite the hook (first tweet) to maximize engagement based on current algorithm preferences for thread expansion.",
+      "category": "general",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\twitter-algorithm-optimizer"
+    },
+    {
+      "id": "video-downloader",
+      "name": "Video Downloader",
+      "description": "Download YouTube videos using standard Python tools (yt-dlp).",
+      "usage": "Download the YouTube video at 'https://youtube.com/watch?v=xyz' in 1080p. Extract the audio track as an MP3 file.",
+      "category": "design",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\video-downloader"
+    },
+    {
+      "id": "web-artifacts-builder",
+      "name": "Web Artifacts Builder",
+      "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state management, routing, or shadcn/ui components - not for simple single-file HTML/JSX artifacts.",
+      "usage": "Scaffold a complex Next.js application structure with a Prisma backend, Authentication, and a dashboard layout using shadcn/ui components.",
+      "category": "design",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\web-artifacts-builder"
+    },
+    {
+      "id": "webapp-testing",
+      "name": "Webapp Testing",
+      "description": "Toolkit for interacting with and testing local web applications using Playwright.",
+      "usage": "Run a Playwright test sequence on 'http://localhost:3000'. click the 'Login' button, enter test credentials, and verify the dashboard loads within 3 seconds.",
+      "category": "development",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\webapp-testing"
+    },
+    {
+      "id": "xlsx",
+      "name": "Xlsx",
+      "description": "Comprehensive spreadsheet creation, editing, and analysis with support for formulas, formatting, data analysis, and visualization. When Claude needs to work with spreadsheets (.xlsx, .xlsm, .csv, .tsv, etc) for: (1) Creating new spreadsheets with formulas and formatting, (2) Reading or analyzing data, (3) Modify existing spreadsheets while preserving formulas, (4) Data analysis and visualization in spreadsheets, or (5) Recalculating formulas",
+      "usage": "Load 'Q3_Sales_Data.xlsx'. Create a pivot table summarizing 'Revenue' by 'Region'. Then generate a Bar Chart visualizing the top 5 performing salespeople.",
+      "category": "productivity",
+      "path": "C:\\Users\\vikas\\.agent\\skills\\xlsx"
+    }
+  ]
+}
